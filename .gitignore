@@ -1,0 +1,12 @@
+*.swp
+*.swo
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+data/
+data_raw/
+logs/
+*.pth
+*.pth.tar
+*.tar
